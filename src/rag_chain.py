@@ -8,7 +8,7 @@ def create_rag_chain(retriever):
     # CHANGED: Using Groq with Llama 3 model
     # It automatically looks for 'GROQ_API_KEY' in your environment
     llm = ChatGroq(
-        model="llama-3.1-8b-instant", 
+        model="openai/gpt-oss-20b", 
         temperature=0
     )
 
